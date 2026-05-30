@@ -58,4 +58,4 @@ async function investigate(context, flag, asin, sku, realm) {
   return out;
 }
 
-module.exports = { investigate, handles: ['Conversion', 'Organic / listing', 'Price / ASP', 'Zero / shutoff'] };
+module.exports = { investigate, handles: ['Conversion', 'Organic / listing', 'Price / ASP', 'Zero / shutoff', 'Mixed', 'Traffic mix'] };

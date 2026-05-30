@@ -12,6 +12,9 @@ const app = express();
 const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 25 * 1024 * 1024 } });
 app.use(express.json());
 app.use(express.static(path.join(__dirname, 'web')));
+// Saved HTML reports live in the project-root output/ dir; serve them so the
+// "Open saved report" link in the UI resolves.
+app.use('/output', express.static(path.resolve(__dirname, '..', 'output')));
 
 // In-memory job store for SSE progress.
 const jobs = new Map();
