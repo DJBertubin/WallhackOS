@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Your logged-in browser session — the keys to your accounts. NEVER commit.
+data/session/
+data/
+
+# Your real ASIN map (copy of skuMap.example.json)
+config/skuMap.json
+
+# Generated reports
+output/
+
+# Logs / OS cruft
+*.log
+.DS_Store

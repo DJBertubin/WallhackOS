@@ -1,8 +1,12 @@
 'use strict';
+const fs = require('fs');
 const path = require('path');
 const Database = require('better-sqlite3');
 
 const DB_PATH = path.resolve(__dirname, '..', 'data', 'history.db');
+// better-sqlite3 won't create the parent dir; on a fresh clone data/ may not
+// exist yet (login hasn't run), so ensure it before opening the database.
+fs.mkdirSync(path.dirname(DB_PATH), { recursive: true });
 const db = new Database(DB_PATH);
 db.pragma('journal_mode = WAL');
 
