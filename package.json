@@ -1,0 +1,22 @@
+{
+  "name": "wallhack-investigator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Weekly Wallhack dashboard triage + automated investigation (Playwright). Reads the Organic Dashboard CSV, flags revenue & CVR moves past your thresholds with a materiality floor, diagnoses the driver, then drives your own logged-in browser session to pull the supporting evidence from Helium10, Seller Central and the Ads console.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "login": "node bin/login.js",
+    "report": "node bin/run.js",
+    "codegen": "playwright codegen",
+    "postinstall": "playwright install chromium",
+    "test": "node test/engine.test.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "playwright": "^1.50.1"
+  },
+  "engines": { "node": ">=18" }
+}

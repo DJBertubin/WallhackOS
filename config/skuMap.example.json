@@ -1,0 +1,26 @@
+{
+  "_comment": "Map each dashboard SKU GROUP to the ASIN(s) and seller SKU(s) behind it, per region. The investigator needs ASINs to look anything up. Fill from your catalog. Groups with no mapping are skipped (and reported). Copy this file to skuMap.json and edit.",
+
+  "USA": {
+    "Skates":        { "asin": "B0XXXXXXX1", "sku": "WH-SKATE-US" },
+    "New Skates":    { "asin": "B0XXXXXXX2", "sku": "WH-NSKATE-US" },
+    "Silent Skates": { "asin": "B0XXXXXXX3", "sku": "WH-SSKATE-US" },
+    "5th Gen Glass": { "asin": "B0XXXXXXX4", "sku": "WH-GLASS5-US" },
+    "SP-005":        { "asin": "B0XXXXXXX5", "sku": "SP-005-US" },
+    "SP-004A":       { "asin": "B0XXXXXXX6", "sku": "SP-004A-US" },
+    "SP-004":        { "asin": "B0XXXXXXX7", "sku": "SP-004-US" }
+  },
+  "Europe": {
+    "Glass":         { "asin": "B0YYYYYYY1", "sku": "WH-GLASS-EU" },
+    "5th Gen Glass": { "asin": "B0YYYYYYY2", "sku": "WH-GLASS5-EU" }
+  },
+  "UK": {
+    "Skates":        { "asin": "B0ZZZZZZZ1", "sku": "WH-SKATE-UK" }
+  },
+  "Japan": {
+    "SP-004A":       { "asin": "B0JJJJJJJ1", "sku": "SP-004A-JP" }
+  },
+  "Canada": {
+    "SP-004A":       { "asin": "B0CCCCCCC1", "sku": "SP-004A-CA" }
+  }
+}
